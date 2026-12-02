@@ -1,0 +1,79 @@
+{
+  "model_name": "HistGradientBoostingClassifier + ColumnTransformer",
+  "version_tag": "v1.0.0-hgbc",
+  "feature_version": "v1.0.0",
+  "threshold": 0.4,
+  "roc_auc": 1.0,
+  "pr_auc": 1.0,
+  "confusion_matrix": [
+    [
+      5733,
+      0
+    ],
+    [
+      0,
+      267
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 5733.0
+    },
+    "1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 267.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6000.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6000.0
+    }
+  },
+  "training_window": {
+    "start": "2026-11-01T00:05:03",
+    "end": "2026-11-13T18:42:37",
+    "total_records": 24000,
+    "fraud_count": 1083,
+    "fraud_ratio": 0.0451
+  },
+  "evaluation_window": {
+    "start": "2026-11-13T18:43:52",
+    "end": "2026-11-16T23:58:14",
+    "total_records": 6000,
+    "fraud_count": 267,
+    "fraud_ratio": 0.0445
+  },
+  "offline_validation_label_status": "LABELED_EVALUATION_SET",
+  "live_monitoring_label_status": "PENDING_SETTLEMENT_LABELS",
+  "features": [
+    "amount",
+    "hour_of_day",
+    "day_of_week",
+    "is_weekend",
+    "device_changed",
+    "location_changed",
+    "sender_avg_amount_30d",
+    "amount_to_avg_ratio",
+    "txn_velocity_10m",
+    "txn_velocity_1h",
+    "is_new_recipient",
+    "receiver_risk_flag",
+    "account_age_days",
+    "channel"
+  ],
+  "total_trained_records": 30000,
+  "fraud_ratio": 0.045
+}

@@ -1,0 +1,171 @@
+{
+  "timestamp": "2026-11-25T17:46:46Z",
+  "dataset_size": 30000,
+  "test_size": 6000,
+  "fraud_ratio": 0.045,
+  "feature_manifest_version": "v1.0.0",
+  "training_window": {
+    "start": "2026-11-01T00:05:03",
+    "end": "2026-11-13T18:42:37",
+    "total_records": 24000,
+    "fraud_count": 1083,
+    "fraud_ratio": 0.0451
+  },
+  "evaluation_window": {
+    "start": "2026-11-13T18:43:52",
+    "end": "2026-11-16T23:58:14",
+    "total_records": 6000,
+    "fraud_count": 267,
+    "fraud_ratio": 0.0445
+  },
+  "offline_validation_label_status": "LABELED_EVALUATION_SET",
+  "live_monitoring_label_status": "PENDING_SETTLEMENT_LABELS",
+  "models": [
+    {
+      "model_name": "Rules Baseline (Deterministic Heuristics)",
+      "threshold": 0.4,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0031,
+      "recall": 0.9963,
+      "precision": 1.0,
+      "f1_score": 0.9981,
+      "confusion_matrix": [
+        [
+          5733,
+          0
+        ],
+        [
+          1,
+          266
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.999825601674224,
+          "recall": 1.0,
+          "f1-score": 0.9999127932327548,
+          "support": 5733.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 0.9962546816479401,
+          "f1-score": 0.99812382739212,
+          "support": 267.0
+        },
+        "accuracy": 0.9998333333333334,
+        "macro avg": {
+          "precision": 0.999912800837112,
+          "recall": 0.99812734082397,
+          "f1-score": 0.9990183103124375,
+          "support": 6000.0
+        },
+        "weighted avg": {
+          "precision": 0.999833362399721,
+          "recall": 0.9998333333333334,
+          "f1-score": 0.9998331842528466,
+          "support": 6000.0
+        }
+      },
+      "latency_ms_per_txn": 0.006
+    },
+    {
+      "model_name": "Logistic Regression (v1.0.0-logistic)",
+      "threshold": 0.4,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          5733,
+          0
+        ],
+        [
+          0,
+          267
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5733.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 267.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        }
+      },
+      "latency_ms_per_txn": 0.001
+    },
+    {
+      "model_name": "HistGradientBoostingClassifier (v1.0.0-hgbc)",
+      "threshold": 0.4,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "brier_score": 0.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "f1_score": 1.0,
+      "confusion_matrix": [
+        [
+          5733,
+          0
+        ],
+        [
+          0,
+          267
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 5733.0
+        },
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 267.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 6000.0
+        }
+      },
+      "latency_ms_per_txn": 0.009
+    }
+  ],
+  "active_production_model": "v1.0.0-hgbc",
+  "baseline_model": "v1.0.0-logistic"
+}
